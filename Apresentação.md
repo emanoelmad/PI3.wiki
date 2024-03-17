@@ -1,1 +1,8 @@
 # Equipe # 
+***
+  ##### AUREA TAISSA SA LIMA ##### 
+ #####  EDICLEITON ALVES DA SILVA #####
+ #####  FRANCISCA CRISTIANA RODRIGUES ARAÚJO #####
+#####  JOSE EMANOEL ALVES MADUREIRA #####
+##### VITOR MANOEL SOUZA VERAS #####
+***
