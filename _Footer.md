@@ -1,2 +1,0 @@
-### Objetivos ###
- Este documento tem o intuito de abordar os requisitos que englobam o projeto de software “Show do Milhão da TI”, este jogo tem o propósito de trazer uma maneira simples e divertida de aprendizagem aos usuários, que usa um conjunto de perguntas de um dado contexto previamente cadastradas em nossa base, para testarem os conhecimentos dos usuários. Neste jogo de perguntas e respostas, a meta é tentar alcançar o prêmio máximo de “1 milhão”, que seria a representação que um usuário poderia obter, ao acertar todas as perguntas a ele dada. 
