@@ -1,4 +1,4 @@
-
+## Equipe ##
 
   ##### AUREA TAISSA SA LIMA ##### 
  #####  EDICLEITON ALVES DA SILVA #####
@@ -6,3 +6,11 @@
 #####  JOSE EMANOEL ALVES MADUREIRA #####
 ##### VITOR MANOEL SOUZA VERAS #####
 
+
+## Linhas de extensão ##
+
+
+ 
+##### Desenvolvimento tecnológico ##### 
+##### Metodologias e estratégias de ensino/aprendizagem ##### 
+##### Tecnologia da Informação ##### 
