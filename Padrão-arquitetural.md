@@ -3,6 +3,12 @@
 Link do nosso Documento Arquitetural
 https://drive.google.com/file/d/1zwfC86_bdiUo9zkSCo21OqidHU-Ac41D/view?usp=sharing
 
+***
+
+Link da nossa imagem arquitetural
+https://drive.google.com/file/d/1Y8qKCxMx0zAZhWrK_m1Ly6EVsIJ5C27D/view?usp=sharing
+
+***
 
 1. Introdução
 Este documento descreve a arquitetura proposta para um sistema de
