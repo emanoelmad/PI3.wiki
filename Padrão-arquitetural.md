@@ -1,7 +1,8 @@
  # Padrão arquitetural # 
 
 Link do nosso Documento Arquitetural
-https://drive.google.com/drive/u/0/my-drive
+https://drive.google.com/file/d/1zwfC86_bdiUo9zkSCo21OqidHU-Ac41D/view?usp=sharing
+
 
 1. Introdução
 Este documento descreve a arquitetura proposta para um sistema de
